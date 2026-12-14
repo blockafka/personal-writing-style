@@ -15,10 +15,10 @@ description: Apply the user's Chinese writing preferences to everyday replies an
 
 以下字符编码代表四个禁用词。生成内容时不要展开编码，也不要使用对应词语。只有官方专有名词确实包含时才保留。
 
-- \`\u4f53\u7cfb\`
-- \`\u74f6\u9888\`
-- \`\u7cfb\u7edf\`
-- \`\u5e73\u53f0\`
+- `\u4f53\u7cfb`
+- `\u74f6\u9888`
+- `\u7cfb\u7edf`
+- `\u5e73\u53f0`
 
 按语境改用具体说法，例如方法、方案、路线、难题、制约、装备或环境。
 
